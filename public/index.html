@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harbor Notes</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="mast">
+        <p class="mark">Harbor</p>
+        <h1>Notes</h1>
+        <p class="lede">Jot a short thought and keep it on this machine. Notes stay in a local file until you delete them.</p>
+      </header>
+
+      <form id="note-form" class="composer">
+        <label for="note-text">New note</label>
+        <textarea id="note-text" name="text" maxlength="500" rows="4" placeholder="What do you want to remember?" required></textarea>
+        <div class="composer-row">
+          <span id="count" class="count">0 / 500</span>
+          <button type="submit">Save note</button>
+        </div>
+        <p id="form-error" class="error" hidden></p>
+      </form>
+
+      <section class="list-wrap" aria-live="polite">
+        <h2>Saved</h2>
+        <ul id="notes" class="notes"></ul>
+        <p id="empty" class="empty">No notes yet.</p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
