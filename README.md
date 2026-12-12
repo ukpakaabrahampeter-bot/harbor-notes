@@ -2,27 +2,15 @@
 
 Harbor Notes is a lightweight, self-hosted web app for jotting down quick notes. There are no accounts, logins, or databases to set up—every note is saved directly to a local JSON file (`data/notes.json`) inside a persistent volume.
 
+## Quick Start (Run from Docker Hub)
 
-## Run from Docker Hub
-
-Make sure you have [Docker](https://docker.com) installed, then pull and run the container directly:
-
-```bash
-docker run -d --name harbor-notes -p 3000:3000 -v harbor-notes-data:/app/data ukpaka/harbor-notes
-```
-
-Open **[http://localhost:3000](http://localhost:3000)** in your browser to add and delete notes.
-
-## Build & Run From Source (Git Clone)
-
-If you cloned this repository and want to build the docker image yourself run this commands from the project folder:
+Make sure you have Docker installed, then run the container directly from Docker Hub:
 
 ```bash
-docker build -t harbor-notes .
-docker run -p 3000:3000 -v harbor-notes-data:/app/data harbor-notes
+docker run -d --name harbor-notes -p 3000:3000 -v harbor-notes-data:/app/data YOUR_DOCKERHUB_USERNAME/harbor-notes:latest
 ```
 
-Open http://localhost:3000 in your browser to add and delete notes.
+Once it is running, open http://localhost:3000 in your browser to start adding and deleting notes.
 
 ## Useful Container Commands
 
