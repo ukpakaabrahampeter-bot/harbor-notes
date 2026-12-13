@@ -2,13 +2,13 @@
 
 Harbor Notes is a lightweight, self-hosted web app for jotting down quick notes. It supports two storage options:
 
-# Link to Deployed application
-https://github.com/ukpakaabrahampeter-bot/harbor-notes
-
 - **Local JSON storage:** Run the application independently without setting up a database. Notes are saved to `data/notes.json`.
 - **PostgreSQL:** Connect the application to a PostgreSQL database for database-backed note storage.
 
 There are no accounts or logins required.
+
+# Link to Deplyed application
+https://harbor-notes.onrender.com/
 
 ## Run from Docker Hub
 
