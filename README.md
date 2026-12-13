@@ -7,7 +7,7 @@ Harbor Notes is a lightweight, self-hosted web app for jotting down quick notes.
 
 There are no accounts or logins required.
 
-## Link to Deplyed application
+## Link to Deployed application
 Kindly click to view live: [harbor-notes](https://harbor-notes.onrender.com/)
 
 ## Run from Docker Hub
